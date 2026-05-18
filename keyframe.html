@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>DOcument</title>
+</head>
+<body>
+	<style>
+        .animated-box {
+            width: 200px;
+            height: 100px;
+            position: relative;
+        }
+        .car-box{   
+            position: absolute;
+            animation-name: moveforward,car-rotate;
+            animation-duration: 1.5s, 0.75s;
+            animation-delay: 0s, 1s;
+            animation-iteration-count: 1, 1;
+            animation-fill-mode: forwards;
+            animation-timing-function: linear;            
+        }
+        .tome{
+        	width: 50px;
+        	height: 100px;
+        	position: absolute;
+        	top: 120px;
+        	left: 950px;
+        	background-color: black;
+        }
+
+        @keyframes moveforward{
+            0%{
+                left: 0;
+            }
+            100%{
+                left: 950px;
+            }
+        }
+
+        @keyframes car-rotate{
+            0%{
+                transform: rotate(0deg);
+            }
+            80%{
+                left: 1025px;
+                transform: rotate(180deg);
+            }
+            100%{
+                left: 1250px;
+                transform: rotate(180deg);
+            }
+        }
+
+        
+    </style>
+    <div class="animated-box">
+        <div class="car-box">
+            <img width="250" heigth="125"src="https://static.vecteezy.com/system/resources/previews/002/083/833/original/red-car-illustration-free-vector.jpg">
+        </div>
+        <div class="tome">
+        	
+        </div>
+    </div>
+
+</body>
+</html>

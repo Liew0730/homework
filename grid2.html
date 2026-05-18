@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style>
+		body {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .grid-container {
+            display: grid;
+          
+            grid-template-columns: repeat(7, 60px);
+           
+            grid-auto-rows: 60px;
+            background-color: #fff;
+            border: 1px solid #000;
+        }
+        .cell {
+            border: 0.5px solid #000;
+            display: flex;
+            align-items: flex-start;
+            padding: 4px;
+            font-size: 14px;
+            font-family: sans-serif;
+            box-sizing: border-box;
+        }
+        
+        .red { background-color: #FF0000; }
+        
+        .pink { background-color: #FFC0CB; }
+    </style>
+</head>
+<body>
+
+<div class="grid-container" id="grid"></div>
+
+<script>
+    
+    const redCells = [2, 3, 8, 11, 14, 15, 18, 21, 22, 25, 28, 30, 40, 46,5, 6, 9, 10, 26, 27, 31, 32,38,39,16,17,23,24,12,13,19,20,33,34];
+    const pinkCells = [9,10,12,13,16,17,18,19,20,23,24,25,26,27,31,32,33,39];
+
+    const container = document.getElementById('grid');
+
+    
+    for (let i = 1; i <= 49; i++) {
+        const div = document.createElement('div');
+        div.className = 'cell';
+        div.innerText = i;
+
+        if (redCells.includes(i)) {
+            div.classList.add('red');
+        } 
+         if (pinkCells.includes(i)) {
+            div.classList.add('pink');
+        }
+
+        container.appendChild(div);
+    }
+</script>
+	
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
